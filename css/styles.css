@@ -126,7 +126,6 @@ a:hover { color: var(--accent-2); }
  * ------------------------------------------------------------------ */
 .rail .role,
 .rail .cv,
-.sub-title,
 .jobmarket,
 .meta > a,
 .meta summary,
@@ -316,7 +315,10 @@ section + section { margin-top: 72px; }
 }
 
 .sub-title {
-  color: var(--accent);
+  font-family: var(--serif);
+  font-size: var(--fs-body);
+  line-height: var(--lh-tight);
+  color: #000;
   margin: 0 0 20px;
 }
 section > .sub-title:not(:first-of-type) { margin-top: 44px; }
